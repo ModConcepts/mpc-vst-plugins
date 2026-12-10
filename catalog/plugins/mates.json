@@ -1,6 +1,6 @@
 { "id": "mates", "name": "Mates", "author": "ModConcepts", "repo": "ModConcepts/Mates",
-  "kind": "instrument", "style": "macro-hybrid", "tags": ["macro-oscillator", "plaits-palette", "granular", "generative", "eurorack", "q-links"], "license": "MIT",
-  "summary": "Eurorack-inspired instrument: a macro oscillator compatible with custom Rubato audio firmware, a circuit-modelled multi-mode filter, VCA, granulator and reverb, 4 function generators and a Turing machine-style sequencer. A fun eurorack style experience. Gen2 only.",
-  "screenshot": "https://raw.githubusercontent.com/ModConcepts/Mates/e4503c6/docs/screenshots/card.png",
+  "kind": "instrument", "style": "macro-hybrid", "tags": ["macro-oscillator", "granular", "generative", "sequencer", "reverb", "eurorack", "q-links"], "license": "MIT",
+  "summary": "Eurorack-inspired instrument: a macro oscillator that loads Rubato Audio's Plaits Palette builds, a circuit-modelled analog multi-mode filter and VCA, a granulator and reverb, four function generators and a Turing machine-style sequencer / random modulator that can be assigned anywhere. Gen2 only.",
+  "screenshot": "https://raw.githubusercontent.com/ModConcepts/Mates/e4503c6ac95d522432dcd0f45238f18770df7d81/docs/screenshots/card.png",
   "asset_pattern": "*-mpc-aarch64.zip", "min_os": "3.10.1",
   "tip": "https://ko-fi.com/E2O82BZ5D8" }
